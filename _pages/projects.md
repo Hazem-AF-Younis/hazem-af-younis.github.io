@@ -39,6 +39,20 @@ Greatest common divisor, Ackermann and k-nearest-neighbor designs, each written 
 [Code on GitHub](https://github.com/Hazem-AF-Younis/zynq-hls-codesign)
 <div style="clear:both;"></div>
 
+### Smart blinds
+<img src="/images/projects/smart-blinds.jpg" alt="Smart blinds test frame: the drawstring spool and pulleys mounted on a wooden frame with the sensor wiring" style="float:right; width:300px; max-width:45%; margin:0 0 1em 1em; border:1px solid #ddd;">
+Vertical window blinds that open and close on their own. Two DC motors turn the blades and draw them across, while a rotary sensor, a linear sensor and a light sensor, each signal-conditioned to 0–1 V, tell an ESP32 where the blinds are and whether it is day or night. The ESP32 talks over MQTT to a Node-RED dashboard and a phone app, so the user can switch between automatic mode, which follows the outdoor light, and manual mode. A four-person EE team project for EE 4260 Measurements & Instrumentation at UW–Platteville (2019), with Nick Gorichs, Morgan Heuvelman and David Rohr and a team of software engineering students. I designed the rotary sensor's signal-conditioning circuit, helped fabricate, integrate and test the system, and compiled the project description, presentation and final report.
+
+[Code and reports on GitHub](https://github.com/Hazem-AF-Younis/smart-blinds)
+<div style="clear:both;"></div>
+
+### AM modulator and demodulator
+<img src="/images/projects/am-modulator.jpg" alt="Oscilloscope trace of the amplitude-modulated output: a carrier whose envelope rises and falls with the message" style="float:right; width:300px; max-width:45%; margin:0 0 1em 1em; border:1px solid #ddd;">
+A circuit that amplitude-modulates a message onto a carrier and recovers it, built to a specification of 80–100% modulation depth, at least 6.45 mW into a 51 Ω load and under 4% distortion. My first design mixed the signals in a common-emitter transistor stage; the final design used an MC1496 balanced modulator, whose cleaner output removed the need for a band-pass filter. The receiver is an envelope detector (a diode and RC low-pass filter) followed by an LM7171 op-amp stage that makes up the diode's loss. EE 4060 Electronic Communications, UW–Platteville (2018).
+
+[Code and reports on GitHub](https://github.com/Hazem-AF-Younis/electronic-communications-labs)
+<div style="clear:both;"></div>
+
 ### Railway crossing controller
 
 A four-state Mealy machine that closes a crossing gate and runs the warning flasher as a train passes from either direction. Three track sensors, one on the crossing and one on each side, tell it where the train is. I first built this as a graduate course project and re-implemented it here.
@@ -78,15 +92,26 @@ The testbench walks a train through every position from both directions, then re
 * **PicoBlaze soft processor on a Spartan-6** (2019). Wrote PicoBlaze assembly for LED patterns and for arithmetic on DIP-switch inputs shown on 7-segment displays, built the design in Xilinx ISE, and verified it with testbenches before loading it on the board. [Code](https://github.com/Hazem-AF-Younis/picoblaze-nexys3).
 * **Ackermann function in hardware** (2019). Used high-level synthesis (Vivado HLS) to turn C into an IP block for a Zybo Zynq board, co-simulated the C and register-transfer-level versions, and drove the block from the ARM core over UART.
 * **Euclid's greatest common divisor in hardware** (2019). The same hardware/software flow on the Zybo board, comparing hardware and software execution times.
+* **Booth's multiplier in Verilog** (2019, team project). A clocked Verilog module that multiplies two 5-bit signed numbers with Booth's algorithm and produces a signed 10-bit product, checked in Quartus II waveform simulation. [Code](https://github.com/Hazem-AF-Younis/ee4720-computer-architecture-labs)
+* **8-bit ALU in Verilog** (2019, team project). Add, subtract and logic operations with negative, zero, overflow and carry flags, simulated in Quartus II and run on an Altera DE2 board. [Code](https://github.com/Hazem-AF-Younis/ee4720-computer-architecture-labs)
+* **Sorting in MIPS assembly** (2019, team project). A QtSpim program that sorts twelve 32-bit integers, asks the user for *n*, and sums the first *n* odd values. [Code](https://github.com/Hazem-AF-Younis/ee4720-computer-architecture-labs)
 * **Table tennis scorekeeper** (2016, team project). A four-person digital logic project on an Altera DE1 board in Quartus II. Buttons and a switch increment, decrement or clear either player's score. An 8-bit counter holds each score, VHDL blocks drive two seven-segment displays per player, and subtractors and comparators declare a winner once a player has at least 11 points and leads by two.
 
 ### Microcontrollers and embedded systems
 * **Analog-to-digital conversion and low-power modes on the MSP430** (2019). Configured the 12-bit converter in both polling and interrupt modes, displayed results on an LCD, and confirmed the low-power modes on an oscilloscope. [Code](https://github.com/Hazem-AF-Younis/msp430-labs).
 * **GPIO, interrupts, and an LCD menu on the MSP430** (2019). Built a button-driven menu on the MSP430F5529 board with one button polled and one interrupt-driven, to show the difference between the two. [Code](https://github.com/Hazem-AF-Younis/msp430-labs).
-* **Smart blinds** (2019, team project). Automated window blinds that respond to light, with manual override. I designed the rotary-sensor signal-conditioning circuit, wrote ESP32 firmware that reads the sensors and reports to Microsoft Azure, and handled integration, calibration, and the cost analysis.
 * **Metronome on the HCS12** (2017, team project). A five-person final project in HCS12 assembly on a Dragon12-Plus2 board. The user types a tempo from 30 to 220 beats per minute, the program converts the typed characters to a number, and a real-time interrupt sets the tick that flashes the LEDs and sounds the speaker. DIP switches choose between beats per minute and beats per second. [Code](https://github.com/Hazem-AF-Younis/hcs12-metronome).
 
-### Circuits
+### Measurements and instrumentation
+* **Temperature measurement system** (2019). Two RTD sensor designs signal-conditioned to 0–3 V and read through an NI myDAQ into a LabVIEW interface that displays the temperature. [Code](https://github.com/Hazem-AF-Younis/smart-blinds)
+* **Angular position sensor** (2019). Designed and fabricated the rotary sensor later used in the smart blinds, with a LabVIEW display of the blade angle. [Code](https://github.com/Hazem-AF-Younis/smart-blinds)
+* **Sensor communication through IoT** (2019). Put the angle sensor on a milled circuit board and sent its readings from an ESP8266 over MQTT to a Node-RED flow on an Amazon Web Services server, which showed them on a web dashboard, lit LEDs by range and emailed the user. [Code](https://github.com/Hazem-AF-Younis/smart-blinds)
+
+### Circuits and communications
+* **Cascode high-frequency amplifier** (2018). Built a cascoded transistor amplifier on soldered perf board to push the upper −3 dB corner higher, and measured a gain of 26 dB with an oscilloscope and a network analyzer. [Code](https://github.com/Hazem-AF-Younis/electronic-communications-labs)
+* **Class AB power amplifier** (2018). A push-pull output stage with matched power transistors, characterized for clipping, frequency response and total harmonic distortion. [Code](https://github.com/Hazem-AF-Younis/electronic-communications-labs)
+* **Colpitts oscillator** (2018). A 110 kHz sine-wave oscillator delivering 16.5 dBm (11 dBm required) with 0.04% total harmonic distortion. [Code](https://github.com/Hazem-AF-Younis/electronic-communications-labs)
+* **Digital communication system in MATLAB** (2018). Sampled a signal, quantized it to 5 bits, line coded it, sent it with QPSK modulation and recovered it. [Code](https://github.com/Hazem-AF-Younis/electronic-communications-labs)
 * **Common-emitter amplifier** (2017). Designed a 2N3904 transistor amplifier to a gain and output-swing specification, simulated it, then built and measured it.
 * **Full-wave rectifier** (2017). Designed a four-diode bridge rectifier with a smoothing capacitor to a ripple specification; the measured output of 7.76 V was close to the 7.6 V calculated.
 
