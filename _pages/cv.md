@@ -67,7 +67,7 @@ Mentoring
 Outreach and volunteering
 ======
 * STEM outreach volunteer, "Kids Make STEM With Heart" workshops, IEEE Dallas Joint Chapter, 2026
-* Foster volunteer, Richardson Humane Society, 2024
+* Foster volunteer, Richardson Humane Society, 2022–2026
 * Emcee and organizer, International Night, International Club, UW–Platteville
 * Member, International Student Advisory Board, UW–Platteville
 
