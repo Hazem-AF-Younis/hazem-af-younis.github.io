@@ -5,7 +5,7 @@ permalink: /course-projects/
 author_profile: true
 ---
 
-Smaller projects from my coursework at UT Dallas and UW–Platteville, grouped by area. My larger design projects are on the [Research](/research/#design-projects) page.
+Smaller projects from my coursework at UT Dallas, UW–Platteville and UW–Fox Valley, grouped by area. My larger design projects are on the [Research](/research/#design-projects) page.
 
 Machine learning
 ------
@@ -13,6 +13,8 @@ Machine learning
 * **Polynomial and radial basis function regression** (2020). Fit a noisy sinusoid two ways, with least-squares polynomial regression (Vandermonde matrices) and ridge regression on radial basis features, and compared training, validation, and test error as model complexity grew.
 * **SVM and k-nearest neighbors comparison** (2020). Studied how the C and gamma settings of a radial-basis-kernel support vector machine trade training error against validation error, then compared the tuned model with k-nearest neighbors on the same data.
 * **Spam classification** (2020). Implemented Naive Bayes and L2-regularized logistic regression (gradient ascent) on term-frequency features to separate spam from legitimate email, and measured the effect of removing stop words.
+* **Predicting a child's height and weight from speech** (2019, team project). For a graduate speech recognition course, a three-person team worked with a children's speech corpus, using Kaldi to time-align phonemes and VoiceSauce to measure formants and other acoustic cues linked to height. My part was researching acoustic cues that could track weight separately from height, and planning separate models for boys' and girls' speech.
+* **k-means clustering in MATLAB** (2018, independent study with Dr. Hynek Boril). Wrote a k-means classifier from scratch on simulated two-feature data, with scatter plots and a fitted multivariate normal density, as a first step toward telling male and female voices apart.
 
 Signal processing
 ------
@@ -25,12 +27,14 @@ FPGA and digital design
 * **PicoBlaze soft processor on a Spartan-6** (2019). Wrote PicoBlaze assembly for LED patterns and for arithmetic on DIP-switch inputs shown on 7-segment displays, built the design in Xilinx ISE, and verified it with testbenches before loading it on the board.
 * **Ackermann function in hardware** (2019). Used high-level synthesis (Vivado HLS) to turn C into an IP block for a Zybo Zynq board, co-simulated the C and register-transfer-level versions, and drove the block from the ARM core over UART.
 * **Euclid's greatest common divisor in hardware** (2019). The same hardware/software flow on the Zybo board, comparing hardware and software execution times.
+* **Table tennis scorekeeper** (2016, team project). A four-person digital logic project on an Altera DE1 board in Quartus II. Buttons and a switch increment, decrement or clear either player's score. An 8-bit counter holds each score, VHDL blocks drive two seven-segment displays per player, and subtractors and comparators declare a winner once a player has at least 11 points and leads by two.
 
 Microcontrollers and embedded systems
 ------
 * **Analog-to-digital conversion and low-power modes on the MSP430** (2019). Configured the 12-bit converter in both polling and interrupt modes, displayed results on an LCD, and confirmed the low-power modes on an oscilloscope.
 * **GPIO, interrupts, and an LCD menu on the MSP430** (2019). Built a button-driven menu on the MSP430F5529 board with one button polled and one interrupt-driven, to show the difference between the two.
 * **Smart blinds** (2019, team project). Automated window blinds that respond to light, with manual override. I designed the rotary-sensor signal-conditioning circuit, wrote ESP32 firmware that reads the sensors and reports to Microsoft Azure, and handled integration, calibration, and the cost analysis.
+* **Metronome on the HCS12** (2017, team project). A five-person final project in HCS12 assembly on a Dragon12-Plus2 board. The user types a tempo from 30 to 220 beats per minute, the program converts the typed characters to a number, and a real-time interrupt sets the tick that flashes the LEDs and sounds the speaker. DIP switches choose between beats per minute and beats per second.
 
 Circuits
 ------
@@ -41,3 +45,7 @@ Software
 ------
 * **Bank account manager** (2017). A C++ program that handles accounts, deposits, withdrawals, and interest across three banks, with password checks and error handling.
 * **Inventory manager** (2017). A C++ program that adds, sells, orders, and sorts inventory items and tracks profit, using parallel arrays and selection sort.
+
+First-year engineering design
+------
+* **Passive solar desalination** (2015, team project, UW–Fox Valley). A five-person team built a solar still that turns salt water into drinking water without pumps or power, with a target of at least one cup of clean water from a liter holding 30 grams of salt. A mirror focuses sunlight onto the salt water and a collector catches the condensed water. I led testing: I confirmed the device worked, recorded it on video, and collected samples of the clean water and the leftover brine.
