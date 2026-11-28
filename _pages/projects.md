@@ -10,10 +10,24 @@ redirect_from:
 Engineering design projects first, then smaller projects from my coursework at UT Dallas, UW–Platteville and UW–Fox Valley, grouped by area. My research is on the [Research](/research/) page.
 
 ## Design projects
-* **Microcoded CPU:** an 8-bit CPU with microsequencer control, built on a four-person team in Verilog and demonstrated on an Altera DE2 FPGA board.
-* **FPGA video game:** a maze-chase game on an Altera DE2 board with 640×480 VGA output, written in VHDL and Verilog.
-* **Hardware/software co-design:** greatest common divisor, Ackermann, and k-nearest-neighbor designs built with high-level synthesis on a Zynq FPGA board, comparing hardware and software timing.
-* **Railway crossing controller:** a Mealy state machine in Verilog with an asynchronous reset and a self-checking testbench, shown below.
+
+### 8-bit CPU with microsequencer control
+<img src="/images/projects/microsequencer-cpu.jpg" alt="Quartus II top-level schematic of the CPU, connecting the data path, the microsequencer and main memory" style="float:right; width:300px; max-width:45%; margin:0 0 1em 1em; border:1px solid #ddd;">
+An 8-bit CPU whose control unit is a microsequencer: each instruction runs as a short sequence of microinstructions stored in a microcode memory, rather than hard-wired state logic. The data path has a program counter, address, data and instruction registers, an accumulator and ALU with a zero flag, a stack pointer and a shared bus. Built at UW–Platteville in 2019 on a four-person team, in Verilog and Quartus II block diagrams, and run on an Altera DE2 board.
+
+[Code on GitHub](https://github.com/Hazem-AF-Younis/microsequencer-cpu)
+<div style="clear:both;"></div>
+
+### FPGA video game
+
+A maze-chase game on an Altera DE2 board with 640×480 VGA output, written in VHDL and Verilog.
+
+### Hardware/software co-design on a Zynq
+<img src="/images/projects/zynq-block-design.jpg" alt="Vivado block design connecting the Zynq ARM processor through AXI DMA to the HLS-generated GCD accelerator" style="float:right; width:300px; max-width:45%; margin:0 0 1em 1em; border:1px solid #ddd;">
+Greatest common divisor, Ackermann and k-nearest-neighbor designs, each written in C++, turned into a hardware block with Vivado high-level synthesis, and placed beside the ARM core on a Zybo Z7-10 board. An ARM application streams inputs to the block over AXI and times the hardware against the same code run in software. A two-person team project with Pranav Jayaram, UT Dallas, 2019.
+
+[Code on GitHub](https://github.com/Hazem-AF-Younis/zynq-hls-codesign)
+<div style="clear:both;"></div>
 
 ### Railway crossing controller
 
@@ -34,7 +48,7 @@ Two design points:
 <figcaption style="font-size:0.8em;">Simulation of an eastbound train. The gate closes in the same cycle the train is detected and reopens once the crossing is clear.</figcaption>
 </figure>
 
-The testbench walks a train through every position from both directions, then resets the machine mid-crossing, checking the outputs and state at each step. Code: [controller](/files/railway-crossing/railway_crossing.v) and [testbench](/files/railway-crossing/railway_crossing_tb.v).
+The testbench walks a train through every position from both directions, then resets the machine mid-crossing, checking the outputs and state at each step. Code: [controller](/files/railway-crossing/railway_crossing.v) and [testbench](/files/railway-crossing/railway_crossing_tb.v), also [on GitHub](https://github.com/Hazem-AF-Younis/railway-crossing-fsm).
 
 ## Course projects
 ### Machine learning
@@ -43,7 +57,7 @@ The testbench walks a train through every position from both directions, then re
 * **SVM and k-nearest neighbors comparison** (2020). Studied how the C and gamma settings of a radial-basis-kernel support vector machine trade training error against validation error, then compared the tuned model with k-nearest neighbors on the same data.
 * **Spam classification** (2020). Implemented Naive Bayes and L2-regularized logistic regression (gradient ascent) on term-frequency features to separate spam from legitimate email, and measured the effect of removing stop words.
 * **Predicting a child's height and weight from speech** (2019, team project). For a graduate speech recognition course, a three-person team worked with a children's speech corpus, using Kaldi to time-align phonemes and VoiceSauce to measure formants and other acoustic cues linked to height. My part was researching acoustic cues that could track weight separately from height, and planning separate models for boys' and girls' speech.
-* **k-means clustering in MATLAB** (2018, independent study with Dr. Hynek Boril). Wrote a k-means classifier from scratch on simulated two-feature data, with scatter plots and a fitted multivariate normal density, as a first step toward telling male and female voices apart.
+* **k-means clustering in MATLAB** (2018, independent study with Dr. Hynek Boril). Wrote a k-means classifier from scratch on simulated two-feature data, with scatter plots and a fitted multivariate normal density, as a first step toward telling male and female voices apart. [Code](https://github.com/Hazem-AF-Younis/kmeans-matlab).
 
 ### Signal processing
 * **Real-time dynamic range compression and noise reduction** (2021). Built an Android app that applies wide dynamic range compression and noise reduction to live audio, then tested how the voice-activity threshold, sound-level threshold, and decision rate change its behavior across recordings made in different noise conditions.
@@ -51,16 +65,16 @@ The testbench walks a train through every position from both directions, then re
 * **FFT versus DFT in real time** (2021). Implemented both transforms for live audio on an Android device and measured how frame size and sampling rate change per-frame processing time.
 
 ### FPGA and digital design
-* **PicoBlaze soft processor on a Spartan-6** (2019). Wrote PicoBlaze assembly for LED patterns and for arithmetic on DIP-switch inputs shown on 7-segment displays, built the design in Xilinx ISE, and verified it with testbenches before loading it on the board.
+* **PicoBlaze soft processor on a Spartan-6** (2019). Wrote PicoBlaze assembly for LED patterns and for arithmetic on DIP-switch inputs shown on 7-segment displays, built the design in Xilinx ISE, and verified it with testbenches before loading it on the board. [Code](https://github.com/Hazem-AF-Younis/picoblaze-nexys3).
 * **Ackermann function in hardware** (2019). Used high-level synthesis (Vivado HLS) to turn C into an IP block for a Zybo Zynq board, co-simulated the C and register-transfer-level versions, and drove the block from the ARM core over UART.
 * **Euclid's greatest common divisor in hardware** (2019). The same hardware/software flow on the Zybo board, comparing hardware and software execution times.
 * **Table tennis scorekeeper** (2016, team project). A four-person digital logic project on an Altera DE1 board in Quartus II. Buttons and a switch increment, decrement or clear either player's score. An 8-bit counter holds each score, VHDL blocks drive two seven-segment displays per player, and subtractors and comparators declare a winner once a player has at least 11 points and leads by two.
 
 ### Microcontrollers and embedded systems
-* **Analog-to-digital conversion and low-power modes on the MSP430** (2019). Configured the 12-bit converter in both polling and interrupt modes, displayed results on an LCD, and confirmed the low-power modes on an oscilloscope.
-* **GPIO, interrupts, and an LCD menu on the MSP430** (2019). Built a button-driven menu on the MSP430F5529 board with one button polled and one interrupt-driven, to show the difference between the two.
+* **Analog-to-digital conversion and low-power modes on the MSP430** (2019). Configured the 12-bit converter in both polling and interrupt modes, displayed results on an LCD, and confirmed the low-power modes on an oscilloscope. [Code](https://github.com/Hazem-AF-Younis/msp430-labs).
+* **GPIO, interrupts, and an LCD menu on the MSP430** (2019). Built a button-driven menu on the MSP430F5529 board with one button polled and one interrupt-driven, to show the difference between the two. [Code](https://github.com/Hazem-AF-Younis/msp430-labs).
 * **Smart blinds** (2019, team project). Automated window blinds that respond to light, with manual override. I designed the rotary-sensor signal-conditioning circuit, wrote ESP32 firmware that reads the sensors and reports to Microsoft Azure, and handled integration, calibration, and the cost analysis.
-* **Metronome on the HCS12** (2017, team project). A five-person final project in HCS12 assembly on a Dragon12-Plus2 board. The user types a tempo from 30 to 220 beats per minute, the program converts the typed characters to a number, and a real-time interrupt sets the tick that flashes the LEDs and sounds the speaker. DIP switches choose between beats per minute and beats per second.
+* **Metronome on the HCS12** (2017, team project). A five-person final project in HCS12 assembly on a Dragon12-Plus2 board. The user types a tempo from 30 to 220 beats per minute, the program converts the typed characters to a number, and a real-time interrupt sets the tick that flashes the LEDs and sounds the speaker. DIP switches choose between beats per minute and beats per second. [Code](https://github.com/Hazem-AF-Younis/hcs12-metronome).
 
 ### Circuits
 * **Common-emitter amplifier** (2017). Designed a 2N3904 transistor amplifier to a gain and output-swing specification, simulated it, then built and measured it.
