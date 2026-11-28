@@ -64,6 +64,13 @@ Mentoring
 * Education mentor, Short-term Working Groups on student engagement and disability accommodations, UT Dallas, 2024–2025
 * Senior design mentor, team that built a mobile audio-crowdsourcing app for lab research data
 
+Outreach and volunteering
+======
+* STEM outreach volunteer, "Kids Make STEM With Heart" workshops, IEEE Dallas Joint Chapter, 2026
+* Foster volunteer, Richardson Humane Society, 2024
+* Emcee and organizer, International Night, International Club, UW–Platteville
+* Member, International Student Advisory Board, UW–Platteville
+
 Technical skills
 ======
 * Digital and embedded: Verilog, VHDL, SystemC, Xilinx Vivado and Vivado HLS, Intel Quartus, Zynq FPGA boards, HCS12 assembly, C/C++, Raspberry Pi, ESP32, LabVIEW, NI DAQ, J1939 CAN bus
