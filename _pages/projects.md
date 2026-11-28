@@ -21,6 +21,8 @@ An 8-bit CPU whose control unit is a microsequencer: each instruction runs as a 
 ### FPGA video game: PACboii
 <img src="/images/projects/pacboii-game.jpg" alt="PACboii running on a VGA monitor: a yellow maze with pills along the paths, the PACboii and ghost sprites, and the title banner and score at the top" style="float:right; width:300px; max-width:45%; margin:0 0 1em 1em; border:1px solid #ddd;">
 A PAC-MAN-style maze game written in VHDL for an Altera DE2 board, drawn on a 640×480 VGA monitor. Four buttons steer the player, the maze walls are checked against the player's pixel position, and the 16×16 PACboii and ghost sprites are stored in memory initialization files. The score goes up with each pill eaten, a switch lets the player be PACboii or the ghost, and a reset switch restarts the game. A five-person team project for EE 4750 Advanced Digital Design at UW–Platteville (2018), with Lucas Gonçalves, Brandon Dane, Alex Giberson and Joshua Afolabi.
+
+[Code on GitHub](https://github.com/Hazem-AF-Younis/pacboii-fpga-game)
 <div style="clear:both;"></div>
 
 ### Hardware/software co-design on a Zynq
