@@ -70,9 +70,9 @@ The testbench walks a train through every position from both directions, then re
 * **k-means clustering in MATLAB** (2018, independent study with Dr. Hynek Boril). Wrote a k-means classifier from scratch on simulated two-feature data, with scatter plots and a fitted multivariate normal density, as a first step toward telling male and female voices apart. [Code](https://github.com/Hazem-AF-Younis/kmeans-matlab).
 
 ### Signal processing
-* **Real-time dynamic range compression and noise reduction** (2021). Built an Android app that applies wide dynamic range compression and noise reduction to live audio, then tested how the voice-activity threshold, sound-level threshold, and decision rate change its behavior across recordings made in different noise conditions.
-* **IIR and adaptive FIR filters on Android** (2021). Moved MATLAB filter designs into a real-time Android app, compared direct-form and second-order-section IIR filters, and watched how step size and frame size change the convergence of an adaptive (LMS) FIR filter.
-* **FFT versus DFT in real time** (2021). Implemented both transforms for live audio on an Android device and measured how frame size and sampling rate change per-frame processing time.
+* **Real-time dynamic range compression and noise reduction** (2021). Built an Android app that applies wide dynamic range compression and noise reduction to live audio, then tested how the voice-activity threshold, sound-level threshold, and decision rate change its behavior across recordings made in different noise conditions. [Code](https://github.com/Hazem-AF-Younis/android-dsp-labs)
+* **IIR and adaptive FIR filters on Android** (2021). Moved MATLAB filter designs into a real-time Android app, compared direct-form and second-order-section IIR filters, and watched how step size and frame size change the convergence of an adaptive (LMS) FIR filter. [Code](https://github.com/Hazem-AF-Younis/android-dsp-labs)
+* **FFT versus DFT in real time** (2021). Implemented both transforms for live audio on an Android device and measured how frame size and sampling rate change per-frame processing time. [Code](https://github.com/Hazem-AF-Younis/android-dsp-labs)
 
 ### FPGA and digital design
 * **PicoBlaze soft processor on a Spartan-6** (2019). Wrote PicoBlaze assembly for LED patterns and for arithmetic on DIP-switch inputs shown on 7-segment displays, built the design in Xilinx ISE, and verified it with testbenches before loading it on the board. [Code](https://github.com/Hazem-AF-Younis/picoblaze-nexys3).
