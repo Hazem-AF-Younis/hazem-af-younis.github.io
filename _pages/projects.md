@@ -18,6 +18,13 @@ An 8-bit CPU whose control unit is a microsequencer: each instruction runs as a 
 [Code on GitHub](https://github.com/Hazem-AF-Younis/microsequencer-cpu)
 <div style="clear:both;"></div>
 
+### 16-bit CPU with microsequencer control
+<img src="/images/projects/microsequencer-cpu-16bit.jpg" alt="Data path of the 16-bit CPU: address, data, instruction and program counter registers, the accumulator and ALU, RAM, and the microsequencer with its microcode ROM, all joined by a shared bus" style="float:right; width:300px; max-width:45%; margin:0 0 1em 1em; border:1px solid #ddd;">
+My solo follow-up to the 8-bit CPU, for CE 6302 Microprocessors and Embedded Systems at UT Dallas (2019). I widened the data path to 16 bits, added subtract, shift and clear for ten instructions in all, wrote each register, the ALU and the control decoding as Verilog modules, and drove them with a 20-bit horizontal microcode in Xilinx ISE for a Spartan-6. Every module and the top-level schematic were finished, but the simulation did not run to completion because of a testbench setup problem, so the CPU was not tested on a board.
+
+[Code on GitHub](https://github.com/Hazem-AF-Younis/microsequencer-cpu-16bit)
+<div style="clear:both;"></div>
+
 ### FPGA video game: PACboii
 <img src="/images/projects/pacboii-game.jpg" alt="PACboii running on a VGA monitor: a yellow maze with pills along the paths, the PACboii and ghost sprites, and the title banner and score at the top" style="float:right; width:300px; max-width:45%; margin:0 0 1em 1em; border:1px solid #ddd;">
 A PAC-MAN-style maze game written in VHDL for an Altera DE2 board, drawn on a 640×480 VGA monitor. Four buttons steer the player, the maze walls are checked against the player's pixel position, and the 16×16 PACboii and ghost sprites are stored in memory initialization files. The score goes up with each pill eaten, a switch lets the player be PACboii or the ghost, and a reset switch restarts the game. A five-person team project for EE 4750 Advanced Digital Design at UW–Platteville (2018), with Lucas Gonçalves, Brandon Dane, Alex Giberson and Joshua Afolabi.
