@@ -87,6 +87,7 @@ The testbench walks a train through every position from both directions, then re
 * **Real-time dynamic range compression and noise reduction** (2021). Built an Android app that applies wide dynamic range compression and noise reduction to live audio, then tested how the voice-activity threshold, sound-level threshold, and decision rate change its behavior across recordings made in different noise conditions. [Code](https://github.com/Hazem-AF-Younis/android-dsp-labs)
 * **IIR and adaptive FIR filters on Android** (2021). Moved MATLAB filter designs into a real-time Android app, compared direct-form and second-order-section IIR filters, and watched how step size and frame size change the convergence of an adaptive (LMS) FIR filter. [Code](https://github.com/Hazem-AF-Younis/android-dsp-labs)
 * **FFT versus DFT in real time** (2021). Implemented both transforms for live audio on an Android device and measured how frame size and sampling rate change per-frame processing time. [Code](https://github.com/Hazem-AF-Younis/android-dsp-labs)
+* **Signals and systems in MATLAB** (2016). Lab reports on signal operations, convolution properties, Fourier series (including the Gibbs phenomenon) and Fourier transform properties. [Code](https://github.com/Hazem-AF-Younis/ee2220-signals-labs)
 
 ### FPGA and digital design
 * **PicoBlaze soft processor on a Spartan-6** (2019). Wrote PicoBlaze assembly for LED patterns and for arithmetic on DIP-switch inputs shown on 7-segment displays, built the design in Xilinx ISE, and verified it with testbenches before loading it on the board. [Code](https://github.com/Hazem-AF-Younis/picoblaze-nexys3).
@@ -95,7 +96,7 @@ The testbench walks a train through every position from both directions, then re
 * **Booth's multiplier in Verilog** (2019, team project). A clocked Verilog module that multiplies two 5-bit signed numbers with Booth's algorithm and produces a signed 10-bit product, checked in Quartus II waveform simulation. [Code](https://github.com/Hazem-AF-Younis/ee4720-computer-architecture-labs)
 * **8-bit ALU in Verilog** (2019, team project). Add, subtract and logic operations with negative, zero, overflow and carry flags, simulated in Quartus II and run on an Altera DE2 board. [Code](https://github.com/Hazem-AF-Younis/ee4720-computer-architecture-labs)
 * **Sorting in MIPS assembly** (2019, team project). A QtSpim program that sorts twelve 32-bit integers, asks the user for *n*, and sums the first *n* odd values. [Code](https://github.com/Hazem-AF-Younis/ee4720-computer-architecture-labs)
-* **Table tennis scorekeeper** (2016, team project). A four-person digital logic project on an Altera DE1 board in Quartus II. Buttons and a switch increment, decrement or clear either player's score. An 8-bit counter holds each score, VHDL blocks drive two seven-segment displays per player, and subtractors and comparators declare a winner once a player has at least 11 points and leads by two.
+* **Table tennis scorekeeper** (2016, team project). A four-person digital logic project on an Altera DE1 board in Quartus II. Buttons and a switch increment, decrement or clear either player's score. An 8-bit counter holds each score, VHDL blocks drive two seven-segment displays per player, and subtractors and comparators declare a winner once a player has at least 11 points and leads by two. [Code](https://github.com/Hazem-AF-Younis/ee3770-digital-logic-labs)
 
 ### Microcontrollers and embedded systems
 * **Analog-to-digital conversion and low-power modes on the MSP430** (2019). Configured the 12-bit converter in both polling and interrupt modes, displayed results on an LCD, and confirmed the low-power modes on an oscilloscope. [Code](https://github.com/Hazem-AF-Younis/msp430-labs).
@@ -112,12 +113,13 @@ The testbench walks a train through every position from both directions, then re
 * **Class AB power amplifier** (2018). A push-pull output stage with matched power transistors, characterized for clipping, frequency response and total harmonic distortion. [Code](https://github.com/Hazem-AF-Younis/electronic-communications-labs)
 * **Colpitts oscillator** (2018). A 110 kHz sine-wave oscillator delivering 16.5 dBm (11 dBm required) with 0.04% total harmonic distortion. [Code](https://github.com/Hazem-AF-Younis/electronic-communications-labs)
 * **Digital communication system in MATLAB** (2018). Sampled a signal, quantized it to 5 bits, line coded it, sent it with QPSK modulation and recovered it. [Code](https://github.com/Hazem-AF-Younis/electronic-communications-labs)
-* **Common-emitter amplifier** (2017). Designed a 2N3904 transistor amplifier to a gain and output-swing specification, simulated it, then built and measured it.
-* **Full-wave rectifier** (2017). Designed a four-diode bridge rectifier with a smoothing capacitor to a ripple specification; the measured output of 7.76 V was close to the 7.6 V calculated.
+* **Common-emitter amplifier** (2017). Designed a 2N3904 transistor amplifier to a gain and output-swing specification, simulated it, then built and measured it. [Code](https://github.com/Hazem-AF-Younis/analog-circuits-labs)
+* **Full-wave rectifier** (2017). Designed a four-diode bridge rectifier with a smoothing capacitor to a ripple specification; the measured output of 7.76 V was close to the 7.6 V calculated. [Code](https://github.com/Hazem-AF-Younis/analog-circuits-labs)
 
 ### Software
 * **Bank account manager** (2017). A C++ program that handles accounts, deposits, withdrawals, and interest across three banks, with password checks and error handling.
-* **Inventory manager** (2017). A C++ program that adds, sells, orders, and sorts inventory items and tracks profit, using parallel arrays and selection sort.
+* **Inventory manager** (2017). A C++ program that adds, sells, orders, and sorts inventory items and tracks profit, using parallel arrays and selection sort. [Code](https://github.com/Hazem-AF-Younis/cs1430-cpp-programs)
+* **Hunt the Wumpus** (2017). A simplified C++ version of the 1970s text game: the player moves or shoots arrows on a grid while the Wumpus wanders at random. [Code](https://github.com/Hazem-AF-Younis/cs1430-cpp-programs)
 
 ### First-year engineering design
 * **Passive solar desalination** (2015, team project, UW–Fox Valley). A five-person team built a solar still that turns salt water into drinking water without pumps or power, with a target of at least one cup of clean water from a liter holding 30 grams of salt. A mirror focuses sunlight onto the salt water and a collector catches the condensed water. I led testing: I confirmed the device worked, recorded it on video, and collected samples of the clean water and the leftover brine.
