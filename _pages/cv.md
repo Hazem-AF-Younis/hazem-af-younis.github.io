@@ -26,6 +26,9 @@ Research and industry
 ======
 * Graduate Research Assistant, CRSS Cochlear Implant Lab, UT Dallas, 2020–present
 * Electrical Engineering Co-op, Seagrave Fire Apparatus, Clintonville, WI, 2018
+  * Designed wiring harness layouts for fire trucks in AutoCAD and modified truck body parts in SolidWorks.
+  * Programmed truck lighting and control logic (warning lights, flashers, horn), tested new components against customer specifications, and drew wiring diagrams for them.
+  * Documented engineering changes and coordinated a harness project across engineering teams, purchasing and parts vendors.
 
 Certifications
 ======
