@@ -40,7 +40,7 @@ Research and industry
   * Deployed real-time speech-command recognition on a Raspberry Pi with a 4-microphone array, with models reaching up to 98.8% test accuracy (IEEE WF-IoT 2021).
   * Worked on site with TI engineers in design reviews, requirements planning and project presentations.
 * Undergraduate independent study (EE 4990), Pioneer Speech Signal Processing Lab, UW–Platteville, with Dr. Hynek Boril, Fall 2018–Spring 2019
-  * Wrote a k-means classifier from scratch in MATLAB as groundwork for classifying male and female voices; the second semester generalized it to any number of dimensions and clusters ([code](https://github.com/Hazem-AF-Younis/kmeans-matlab)).
+  * Implemented k-means clustering in MATLAB without toolbox functions, then extended it to any number of dimensions and clusters, as groundwork for separating male and female voices ([code](https://github.com/Hazem-AF-Younis/kmeans-matlab)).
 * Electrical Engineering Co-op, Seagrave Fire Apparatus, Clintonville, WI, 2018
   * Designed wiring harness layouts for fire trucks in AutoCAD and modified truck body parts in SolidWorks.
   * Programmed truck lighting and control logic (warning lights, flashers, horn), tested new components against customer specifications, and drew wiring diagrams for them.
