@@ -59,7 +59,7 @@ I design research projects that undergraduates can own from the first week.
 
 **What we learned.** The first trial produced a useful negative result. With an even slowdown, plainly slowed video already stays in sync, so the lip-sync model has nothing to fix, and it made the mouth noticeably blurrier, a real cost for lip reading. That points the project toward uneven slowdown, which is how people actually speak slowly: pauses and vowels stretch more than consonants. There, plain video can't keep up with the audio, and a model that redraws the lips from the audio should matter.
 
-**Status.** In progress. She is comparing the two slowdown methods across several clips and speeds, then running a first uneven-slowdown trial. A small listener pilot with vocoded (cochlear implant–simulated) speech is planned for spring.
+**Status.** In progress. After the first trial, the student joined the lab in November 2026. The next phase tests uneven slowdown, where pauses stretch more than words, and the project now connects to the lab's broader research on speaker traits such as speech rate. A small listener pilot with vocoded (cochlear implant–simulated) speech is planned for spring.
 
 Earlier, I mentored a senior design team that built a mobile app for crowdsourcing audio data.
 
