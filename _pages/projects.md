@@ -34,7 +34,7 @@ A PAC-MAN-style maze game written in VHDL for an Altera DE2 board, drawn on a 64
 
 ### Hardware/software co-design on a Zynq
 <img src="/images/projects/zynq-block-design.jpg" alt="Vivado block design connecting the Zynq ARM processor through AXI DMA to the HLS-generated GCD accelerator" style="float:right; width:300px; max-width:45%; margin:0 0 1em 1em; border:1px solid #ddd;">
-Greatest common divisor, Ackermann and k-nearest-neighbor designs, each written in C++, turned into a hardware block with Vivado high-level synthesis, and placed beside the ARM core on a Zybo Z7-10 board. An ARM application streams inputs to the block over AXI and times the hardware against the same code run in software. A two-person team project with Pranav Jayaram, UT Dallas, 2019.
+Greatest common divisor, Ackermann and k-nearest-neighbor designs, each written in C++, turned into a hardware block with Vivado high-level synthesis, and placed beside the ARM core on a Zybo Z7-10 board. An ARM application streams inputs to the block over AXI and times the hardware against the same code run in software. EEDG 6370 Reconfigurable Systems, UT Dallas, 2019.
 
 [Code on GitHub](https://github.com/Hazem-AF-Younis/zynq-hls-codesign)
 <div style="clear:both;"></div>
