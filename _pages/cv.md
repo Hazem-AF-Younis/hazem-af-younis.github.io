@@ -73,7 +73,7 @@ Outreach and volunteering
 
 Technical skills
 ======
-* Digital and embedded: Verilog, VHDL, SystemC, Xilinx Vivado and Vivado HLS, Intel Quartus, Zynq FPGA boards, HCS12 assembly, C/C++, Raspberry Pi, ESP32, LabVIEW, NI DAQ, J1939 CAN bus
+* Digital and embedded: Verilog, VHDL, SystemC, Xilinx Vivado and Vivado HLS, Intel Quartus, Zynq FPGA boards, MSP430, HCS12 assembly, C/C++, Raspberry Pi, ESP32, LabVIEW, NI DAQ, J1939 CAN bus
 * Programming and platforms: Python, MATLAB, Bash, Git, Linux, SLURM GPU clusters, AWS, AutoCAD, SolidWorks
 * Speech and machine learning: PyTorch, torchaudio, TensorFlow Lite, Whisper, wav2vec 2.0, librosa, Parselmouth
 
