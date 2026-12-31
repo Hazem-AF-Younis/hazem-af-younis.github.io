@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+<rect width="760" height="380" fill="#ffffff"/>
+<text x="16" y="26" font-size="16" font-weight="600" fill="#1f1f1f">Voice conversion helped 5 of 12 voices</text>
+<text x="16" y="46" font-size="13" fill="#5f5f5f">Change in word recognition after conversion, in percentage points. Each bar is one target voice.</text>
+<line x1="56" x2="740" y1="117.8" y2="117.8" stroke="#e6e6e6" stroke-width="1"/>
+<text x="48" y="121.8" font-size="12" text-anchor="end" fill="#5f5f5f">+5</text>
+<line x1="56" x2="740" y1="171.7" y2="171.7" stroke="#8a8a8a" stroke-width="1"/>
+<text x="48" y="175.7" font-size="12" text-anchor="end" fill="#5f5f5f">0</text>
+<line x1="56" x2="740" y1="225.5" y2="225.5" stroke="#e6e6e6" stroke-width="1"/>
+<text x="48" y="229.5" font-size="12" text-anchor="end" fill="#5f5f5f">−5</text>
+<line x1="56" x2="740" y1="279.4" y2="279.4" stroke="#e6e6e6" stroke-width="1"/>
+<text x="48" y="283.4" font-size="12" text-anchor="end" fill="#5f5f5f">−10</text>
+<line x1="56" x2="740" y1="333.2" y2="333.2" stroke="#e6e6e6" stroke-width="1"/>
+<text x="48" y="337.2" font-size="12" text-anchor="end" fill="#5f5f5f">−15</text>
+<path d="M67.5,171.7 V89.5 Q67.5,85.5 71.5,85.5 H97.5 Q101.5,85.5 101.5,89.5 V171.7 Z" fill="#2a78d6"/>
+<text x="84.5" y="79.5" font-size="13" font-weight="600" text-anchor="middle" fill="#1f1f1f">+8</text>
+<path d="M124.5,171.7 V111.1 Q124.5,107.1 128.5,107.1 H154.5 Q158.5,107.1 158.5,111.1 V171.7 Z" fill="#2a78d6"/>
+<path d="M181.5,171.7 V132.6 Q181.5,128.6 185.5,128.6 H211.5 Q215.5,128.6 215.5,132.6 V171.7 Z" fill="#2a78d6"/>
+<path d="M238.5,171.7 V143.4 Q238.5,139.4 242.5,139.4 H268.5 Q272.5,139.4 272.5,143.4 V171.7 Z" fill="#2a78d6"/>
+<path d="M295.5,171.7 V154.2 Q295.5,150.2 299.5,150.2 H325.5 Q329.5,150.2 329.5,154.2 V171.7 Z" fill="#2a78d6"/>
+<path d="M352.5,171.7 V200.0 Q352.5,204.0 356.5,204.0 H382.5 Q386.5,204.0 386.5,200.0 V171.7 Z" fill="#e34948"/>
+<path d="M409.5,171.7 V201.1 Q409.5,205.1 413.5,205.1 H439.5 Q443.5,205.1 443.5,201.1 V171.7 Z" fill="#e34948"/>
+<path d="M466.5,171.7 V215.1 Q466.5,219.1 470.5,219.1 H496.5 Q500.5,219.1 500.5,215.1 V171.7 Z" fill="#e34948"/>
+<path d="M523.5,171.7 V223.7 Q523.5,227.7 527.5,227.7 H553.5 Q557.5,227.7 557.5,223.7 V171.7 Z" fill="#e34948"/>
+<path d="M580.5,171.7 V239.8 Q580.5,243.8 584.5,243.8 H610.5 Q614.5,243.8 614.5,239.8 V171.7 Z" fill="#e34948"/>
+<path d="M637.5,171.7 V248.5 Q637.5,252.5 641.5,252.5 H667.5 Q671.5,252.5 671.5,248.5 V171.7 Z" fill="#e34948"/>
+<path d="M694.5,171.7 V323.8 Q694.5,327.8 698.5,327.8 H724.5 Q728.5,327.8 728.5,323.8 V171.7 Z" fill="#e34948"/>
+<text x="711.5" y="343.8" font-size="13" font-weight="600" text-anchor="middle" fill="#1f1f1f">−14.5</text>
+</svg>

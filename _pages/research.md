@@ -11,19 +11,28 @@ Making unfamiliar voices easier to understand
 ------
 **The question.** Cochlear implants deliver only a coarse version of speech, so understanding a new voice, especially in noise, is hard. Listeners generally understand voices they know better than voices they don't. Can that familiarity advantage be engineered, so that an unfamiliar talker becomes easier to understand?
 
-**The approach.** I work on a "speaker-in-the-loop" approach in two stages. First, I measured the natural familiarity advantage: cochlear implant users and normal-hearing listeners heard sentences spoken by well-known public figures and by unknown talkers, in quiet and in noise. Second, I used deep-learning voice conversion (StarGANv2-VC) to re-voice unfamiliar sentences in the familiar voices, then measured word recognition with the same listeners. To prepare the training data, I built a speaker-verification pipeline (ECAPA-TDNN embeddings) that keeps only clean, single-speaker audio for each target voice. I evaluate the converted speech two ways: with listeners, and with objective measures (STOI and log-spectral distance) that show where measured quality and what listeners actually understand part ways.
+**The approach.** I tested this in two stages, with 7 cochlear implant users and 10 normal-hearing listeners. First, listeners heard sentences from 12 well-known public figures and 2 unknown talkers, in quiet and in noise, to measure how much a familiar voice helps on its own. Second, I trained a deep-learning voice conversion model (StarGANv2-VC) to re-voice standard test sentences in those 12 familiar voices, then measured how many words cochlear implant users understood. To prepare the training data, I built a speaker-verification pipeline (ECAPA-TDNN embeddings) that keeps only clean, single-speaker audio for each voice.
 
-**What we found.** Familiar voices helped: for cochlear implant users, recognizable voices held up better than an unknown voice, especially in noise. Voice conversion helped for some target voices but not others. It raised word recognition for 5 of 12 target voices, by up to 8 percentage points, and lowered it for others. The difference trended with each target speaker's own acoustic traits, which points to a trade-off between keeping a voice's identity and keeping the cues an implant depends on.
+**What we found.** Familiar voices held up better than unknown ones for cochlear implant users, especially in noise. Voice conversion depended on the voice: it raised word recognition for 5 of the 12, by up to 8 percentage points, and lowered it for the other 7.
 
-**Status.** Accepted to and presented at the IEEE Spoken Language Technology Workshop (SLT 2026); earlier stages presented at the Conference on Implantable Auditory Prostheses (CIAP 2025). Ongoing work looks at how far a voice should be converted and at making these systems work for more talkers.
+<figure style="margin: 0.5em 0 1em;">
+<img src="/images/slt2026-conversion-gain.svg" alt="Bar chart of the change in word recognition for 12 target voices after voice conversion. Five voices improved, by 8, 6, 4, 3 and 2 percentage points. Seven got worse, by 3.0, 3.1, 4.4, 5.2, 6.7, 7.5 and 14.5 percentage points." style="max-width:100%;">
+<figcaption style="font-size:0.8em;">Results for 7 cochlear implant users, drawn from the data reported in H. Younis and J. H. L. Hansen, IEEE SLT 2026.</figcaption>
+</figure>
+
+**Why it matters.** The gains trended with each voice's own acoustic traits, such as its pitch range and higher resonances. Common software measures of speech quality (STOI and log-spectral distance) didn't predict them well: of the 6 voices those measures favored, 4 became harder to understand. For hearing technology, converted speech has to be tested with the people who will listen to it.
+
+**Status.** Presented as a poster at the IEEE Spoken Language Technology Workshop (SLT 2026) in Palermo, Italy, December 2026. Earlier stages were presented at the Conference on Implantable Auditory Prostheses (CIAP 2025) and [UT Dallas's ECE Research Day](/files/2026-ece-research-day-poster.pdf). I'm now studying how far an unfamiliar voice should be moved toward a familiar one.
 
 Testing with listeners beyond the lab
 ------
-<img src="/images/cci-cloud.png" alt="CCi-CLOUD system diagram: a cochlear implant user connects from home to a remote AWS server; test audio plays through a speaker, is processed by the CCi-MOBILE research platform, and is delivered to the cochlear implant as electric stimulation." style="max-width:100%; margin: 0.5em 0 1em;">
+<img src="/images/cci-cloud.png" alt="CCi-CLOUD system diagram, shown with the CCi-MOBILE research platform: a cochlear implant user connects from home to a remote AWS server; test audio plays through a speaker, is processed by the CCi-MOBILE research platform, and is delivered to the cochlear implant as electric stimulation." style="max-width:100%; margin: 0.5em 0 1em;">
 
 **The question.** Most cochlear implant listening studies require people to travel to a lab, which limits who can take part and how often. Can these experiments run reliably from wherever the participant is?
 
-**The approach.** As part of the NIH-funded CCi-MOBILE project, I built CCi-CLOUD, which runs listening experiments on Amazon Web Services. A participant connects to a remote test session from their own location; the test audio is processed by the CCi-MOBILE research platform and delivered to their implant as electric stimulation. I compared remote results against conventional sound-booth testing with normal-hearing and cochlear implant listeners.
+**The approach.** As part of the NIH-funded CCi-MOBILE project, I built CCi-CLOUD, which runs listening experiments on Amazon Web Services. A participant connects to a secure virtual desktop from their own location, so everyone uses the same software and sounds. Listeners use their own implant processors or CCi-MOBILE, our lab's research processor. I compared remote results with conventional sound-booth testing over 52 sessions with 20 normal-hearing listeners and 6 cochlear implant users, on three tasks: understanding sentences, recognizing familiar speakers and identifying everyday sounds.
+
+**What we found.** For normal-hearing listeners, every significant difference between test conditions in the sound booth also appeared in the remote sessions. Overall scores still shifted, mostly downward in background noise, so remote and booth scores are comparable but not interchangeable.
 
 **Status.** Presented at CIAP 2023; journal manuscript submitted to *Cochlear Implants International*.
 
@@ -36,7 +45,7 @@ Speech technology on small devices
 
 **The question.** How well can voice commands be recognized in real time on a small, low-power device, and what does it cost in accuracy?
 
-**The approach.** On a Texas Instruments–sponsored project, I trained standard and depthwise-separable convolutional networks (CNN and DS-CNN) on the Google Speech Commands dataset and deployed them on a Raspberry Pi with a four-microphone array, using TensorFlow Lite with on-device feature extraction. Across five commands, the models reached 92.9% to 98.8% test accuracy, and the deployed system ran in real time under tight memory and compute limits.
+**The approach.** On a Texas Instruments–sponsored project, I trained standard and depthwise-separable convolutional networks (CNN and DS-CNN) on the Google Speech Commands dataset and deployed them on a Raspberry Pi with a four-microphone array, using TensorFlow Lite with on-device feature extraction. Across five commands, the models reached 92.9% to 98.8% test accuracy. Converting one model for the device shrank it from 181 KB to 70 KB, and each 1-second window of audio was processed in under half a second.
 
 **Status.** Published at IEEE WF-IoT 2021. [Code on GitHub](https://github.com/Hazem-AF-Younis/wfiot2021-embedded-command-recognition).
 

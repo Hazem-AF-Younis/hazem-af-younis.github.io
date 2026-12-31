@@ -23,7 +23,7 @@ For three fall semesters I have been the instructor of record for UT Dallas's re
 
 Research
 ======
-In the Cochlear Implant Lab at UT Dallas's Center for Robust Speech Systems, I build and test speech processing systems for people with hearing loss. My doctoral work uses deep-learning voice conversion to make unfamiliar talkers sound closer to voices a cochlear implant user already knows, then tests whether that familiarity helps the listener understand them. I also built CCi-CLOUD, a cloud platform for remote listening experiments, as part of the NIH-funded CCi-MOBILE project. [More about my research](/research/).
+In the Cochlear Implant Lab at UT Dallas's Center for Robust Speech Systems, I build and test speech processing systems for people with hearing loss. My doctoral work uses deep-learning voice conversion to make unfamiliar talkers sound closer to voices a cochlear implant user already knows, then tests whether that familiarity helps the listener understand them. I presented the first results at the IEEE Spoken Language Technology Workshop (SLT) in December 2026: converting speech into a familiar voice raised word recognition for 5 of 12 voices and lowered it for the rest. I also built CCi-CLOUD, a cloud platform for remote listening experiments, as part of the NIH-funded CCi-MOBILE project. [More about my research](/research/).
 
 Education
 ======
