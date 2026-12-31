@@ -13,12 +13,12 @@ Making unfamiliar voices easier to understand
 
 **The approach.** I tested this in two stages, with 7 cochlear implant users and 10 normal-hearing listeners. First, listeners heard sentences from 12 well-known public figures and 2 unknown talkers, in quiet and in noise, to measure how much a familiar voice helps on its own. Second, I trained a deep-learning voice conversion model (StarGANv2-VC) to re-voice standard test sentences in those 12 familiar voices, then measured how many words cochlear implant users understood. To prepare the training data, I built a speaker-verification pipeline (ECAPA-TDNN embeddings) that keeps only clean, single-speaker audio for each voice.
 
-**What we found.** Familiar voices held up better than unknown ones for cochlear implant users, especially in noise. Voice conversion depended on the voice: it raised word recognition for 5 of the 12, by up to 8 percentage points, and lowered it for the other 7.
-
 <figure style="margin: 0.5em 0 1em;">
-<img src="/images/slt2026-conversion-gain.svg" alt="Bar chart of the change in word recognition for 12 target voices after voice conversion. Five voices improved, by 8, 6, 4, 3 and 2 percentage points. Seven got worse, by 3.0, 3.1, 4.4, 5.2, 6.7, 7.5 and 14.5 percentage points." style="max-width:100%;">
-<figcaption style="font-size:0.8em;">Results for 7 cochlear implant users, drawn from the data reported in H. Younis and J. H. L. Hansen, IEEE SLT 2026.</figcaption>
+<img src="/images/slt2026-pipeline.jpg" alt="Three-stage pipeline. Stage 1, generative voice conversion: source speech and a familiar speaker's voice feed acoustic and style embeddings, then a StarGANv2-VC generator. Stage 2, clinical cochlear implant interface: a clinical audio processor turns the sound into electric stimulation. Stage 3, listener evaluation: speech perception testing gives a percent word recognition score." style="max-width:100%;">
+<figcaption style="font-size:0.8em;">VC: voice conversion. CI: cochlear implant. Figure from H. Younis and J. H. L. Hansen, IEEE SLT 2026.</figcaption>
 </figure>
+
+**What we found.** Familiar voices held up better than unknown ones for cochlear implant users, especially in noise. Voice conversion depended on the voice: it raised word recognition for 5 of the 12, by up to 8 percentage points, and lowered it for the other 7.
 
 **Why it matters.** The gains trended with each voice's own acoustic traits, such as its pitch range and higher resonances. Common software measures of speech quality (STOI and log-spectral distance) didn't predict them well: of the 6 voices those measures favored, 4 became harder to understand. For hearing technology, converted speech has to be tested with the people who will listen to it.
 
