@@ -22,7 +22,7 @@ Making unfamiliar voices easier to understand
 
 **Why it matters.** The gains trended with each voice's own acoustic traits, such as its pitch range and higher resonances. Common software measures of speech quality (STOI and log-spectral distance) didn't predict them well: of the 6 voices those measures favored, 4 became harder to understand. For hearing technology, converted speech has to be tested with the people who will listen to it.
 
-**Status.** Presented as a poster at the IEEE Spoken Language Technology Workshop (SLT 2026) in Palermo, Italy, December 2026. Earlier stages were presented at the Conference on Implantable Auditory Prostheses (CIAP 2025) and [UT Dallas's ECE Research Day](/files/2026-ece-research-day-poster.pdf). I'm now studying how far an unfamiliar voice should be moved toward a familiar one.
+**Status.** [Presented as a poster](/files/2026-slt-poster.pdf) at the IEEE Spoken Language Technology Workshop (SLT 2026) in Palermo, Italy, December 2026. Earlier stages were presented at the Conference on Implantable Auditory Prostheses (CIAP 2025) and [UT Dallas's ECE Research Day](/files/2026-ece-research-day-poster.pdf). I'm now studying how far an unfamiliar voice should be moved toward a familiar one.
 
 Testing with listeners beyond the lab
 ------
