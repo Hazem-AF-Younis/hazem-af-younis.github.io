@@ -30,9 +30,9 @@ Testing with listeners beyond the lab
 
 **The question.** Most cochlear implant listening studies require people to travel to a lab, which limits who can take part and how often. Can these experiments run reliably from wherever the participant is?
 
-**The approach.** As part of the NIH-funded CCi-MOBILE project, I built CCi-CLOUD, which runs listening experiments on Amazon Web Services. A participant connects to a secure virtual desktop from their own location, so everyone uses the same software and sounds. Listeners use their own implant processors or CCi-MOBILE, our lab's research processor. I compared remote results with conventional sound-booth testing over 52 sessions with 20 normal-hearing listeners and 6 cochlear implant users, on three tasks: understanding sentences, recognizing familiar speakers and identifying everyday sounds.
+**The approach.** As part of the NIH-funded CCi-MOBILE project, I built CCi-CLOUD, which runs listening experiments on Amazon Web Services. A participant connects to a secure virtual desktop from their own location, so everyone uses the same software and sounds. Implant users listen through their own processors or CCi-MOBILE, our lab's research processor. I compared remote results with conventional sound-booth testing over 52 sessions with 20 normal-hearing listeners and 6 cochlear implant users, on three tasks: understanding sentences, recognizing familiar speakers and identifying everyday sounds.
 
-**What we found.** For normal-hearing listeners, every significant difference between test conditions in the sound booth also appeared in the remote sessions. Overall scores still shifted, mostly downward in background noise, so remote and booth scores are comparable but not interchangeable.
+**What we found.** For normal-hearing listeners, every significant difference between test conditions in the sound booth also appeared in the remote sessions. Overall scores still shifted, mainly lower for speech in background noise, so remote and booth scores are comparable but not interchangeable.
 
 **Status.** Presented at CIAP 2023; journal manuscript submitted to *Cochlear Implants International*.
 
