@@ -36,7 +36,7 @@ Research and industry
   * Measured how much a familiar voice helps cochlear implant users understand speech, and trained a voice-conversion model as a baseline for bringing unfamiliar talkers closer to voices a listener knows (IEEE SLT 2026).
   * Built CCi-CLOUD, an AWS platform for remote listening tests with cochlear implant users, and compared it with sound-booth testing.
   * Contributed to the NIH-funded CCi-MOBILE research platform.
-* Graduate Research Assistant, Texas Instruments–sponsored project, UT Dallas, 2020–2021
+* Research Intern, Texas Instruments–sponsored project, UT Dallas, 2020–2021
   * Deployed real-time speech-command recognition on a Raspberry Pi with a 4-microphone array, with models reaching up to 98.8% test accuracy (IEEE WF-IoT 2021).
   * Worked on site with TI engineers in design reviews, requirements planning and project presentations.
 * Undergraduate independent study (EE 4990), Pioneer Speech Signal Processing Lab, UW–Platteville, with Dr. Hynek Boril, Fall 2018–Spring 2019
