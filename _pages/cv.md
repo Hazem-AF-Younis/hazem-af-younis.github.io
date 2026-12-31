@@ -43,7 +43,7 @@ Research and industry
   * Implemented k-means clustering in MATLAB without toolbox functions, then extended it to any number of dimensions and clusters, as groundwork for separating male and female voices ([code](https://github.com/Hazem-AF-Younis/kmeans-matlab)).
 * Electrical Engineering Co-op, Seagrave Fire Apparatus, Clintonville, WI, 2018
   * Designed wiring harness layouts for fire trucks in AutoCAD and modified truck body parts in SolidWorks.
-  * Programmed truck lighting and control logic (warning lights, flashers, horn), tested new components against customer specifications, and drew wiring diagrams for them.
+  * Programmed truck lighting and control logic (warning lights, flashers, horn) and drew wiring diagrams.
   * Documented engineering changes and coordinated a harness project across engineering teams, purchasing and parts vendors.
 
 Design projects

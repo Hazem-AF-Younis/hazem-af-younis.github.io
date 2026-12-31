@@ -39,6 +39,13 @@ Greatest common divisor, Ackermann and k-nearest-neighbor designs, each written 
 [Code on GitHub](https://github.com/Hazem-AF-Younis/zynq-hls-codesign)
 <div style="clear:both;"></div>
 
+### Interrupts, ADC and low-power modes on the MSP430
+
+Two labs in C on TI's MSP430F5529 board, for CE 6302 Microprocessors and Embedded Systems at UT Dallas (2019). In the first, a button-driven LCD menu draws a different figure for each choice, with one button polled and the other interrupt-driven, to show the difference between the two. In the second, I set up the 12-bit analog-to-digital converter at the register level, read a 0–2 V input and showed the voltage on the LCD, first by polling and then with an interrupt that wakes the processor from a low-power mode. I checked each low-power mode by watching the clock outputs on an oscilloscope.
+
+[Code and reports on GitHub](https://github.com/Hazem-AF-Younis/msp430-labs)
+<div style="clear:both;"></div>
+
 ### Smart blinds
 <img src="/images/projects/smart-blinds.jpg" alt="Smart blinds test frame: the drawstring spool and pulleys mounted on a wooden frame with the sensor wiring" style="float:right; width:300px; max-width:45%; margin:0 0 1em 1em; border:1px solid #ddd;">
 Vertical window blinds that open and close on their own. Two DC motors turn the blades and draw them across, while a rotary sensor, a linear sensor and a light sensor, each signal-conditioned to 0–1 V, tell an ESP32 where the blinds are and whether it is day or night. The ESP32 talks over MQTT to a Node-RED dashboard and a phone app, so the user can switch between automatic mode, which follows the outdoor light, and manual mode. A four-person EE team project for EE 4260 Measurements & Instrumentation at UW–Platteville (2019), with Nick Gorichs, Morgan Heuvelman and David Rohr and a team of software engineering students. I designed the rotary sensor's signal-conditioning circuit, helped fabricate, integrate and test the system, and compiled the project description, presentation and final report.
@@ -53,26 +60,12 @@ A circuit that amplitude-modulates a message onto a carrier and recovers it, bui
 [Code and reports on GitHub](https://github.com/Hazem-AF-Younis/uw-platteville-ee-coursework/tree/main/communications/ee4060-electronic-communications/lab4-am-modulator-demodulator)
 <div style="clear:both;"></div>
 
-### Railway crossing controller
+### Cascode high-frequency amplifier
+<img src="/images/projects/cascode-amplifier.jpg" alt="The cascode amplifier soldered on perf board" style="float:right; width:300px; max-width:45%; margin:0 0 1em 1em; border:1px solid #ddd;">
+A cascode transistor amplifier that I designed, simulated and soldered on perf board. Soldering helped reach a higher upper −3 dB corner. I measured a gain of 20 V/V, or 26 dB, on an oscilloscope and 23 dB on a network analyzer, and used the network analyzer to find both −3 dB corners. EE 4060 Electronic Communications, UW–Platteville (2018).
 
-A four-state Mealy machine that closes a crossing gate and runs the warning flasher as a train passes from either direction. Three track sensors, one on the crossing and one on each side, tell it where the train is. I first built this as a graduate course project and re-implemented it here.
-
-<figure style="margin: 0.5em 0 1em;">
-<img src="/images/railway-state-diagram.png" alt="State diagram with four states in a ring. FAR goes to APPROACHING when a train is detected, closing the gate. APPROACHING goes to IN_CROSSING when the train is on the crossing. IN_CROSSING goes to LEAVING when the crossing clears. LEAVING goes back to FAR when all sensors are clear. The gate is closed in APPROACHING and IN_CROSSING and open in FAR and LEAVING. Reset returns the machine to FAR." style="max-width:100%;">
-<figcaption style="font-size:0.8em;">State diagram. Edge labels show sensors / gate and flasher.</figcaption>
-</figure>
-
-Two design points:
-
-* **Why Mealy.** In FAR, the outputs depend on the sensors directly, so the gate starts closing in the same clock cycle the train is detected, one cycle sooner than a Moore machine.
-* **Why LEAVING is its own state.** An occupied outer sensor means "close the gate" for an arriving train but "do nothing" for the tail of a departing one. The sensors look the same in both cases; only the state tells them apart.
-
-<figure style="margin: 0.5em 0 1em;">
-<img src="/images/railway-waveform.png" alt="Simulation waveform of an eastbound train. The gate and flasher turn on at 16 nanoseconds, in the same clock cycle the west sensor rises and before the state leaves FAR. They turn off at 85 nanoseconds when the state becomes LEAVING, while the east sensor is still high." style="max-width:100%;">
-<figcaption style="font-size:0.8em;">Simulation of an eastbound train. The gate closes in the same cycle the train is detected and reopens once the crossing is clear.</figcaption>
-</figure>
-
-The testbench walks a train through every position from both directions, then resets the machine mid-crossing, checking the outputs and state at each step. Code: [controller](/files/railway-crossing/railway_crossing.v) and [testbench](/files/railway-crossing/railway_crossing_tb.v), also [on GitHub](https://github.com/Hazem-AF-Younis/railway-crossing-fsm).
+[Report and measurements on GitHub](https://github.com/Hazem-AF-Younis/uw-platteville-ee-coursework/tree/main/communications/ee4060-electronic-communications/lab1-cascode-amplifier)
+<div style="clear:both;"></div>
 
 ## Course projects
 ### Machine learning
@@ -101,8 +94,6 @@ The testbench walks a train through every position from both directions, then re
 * **Table tennis scorekeeper** (2016, team project). A four-person digital logic project on an Altera DE1 board in Quartus II. Buttons and a switch increment, decrement or clear either player's score. An 8-bit counter holds each score, VHDL blocks drive two seven-segment displays per player, and subtractors and comparators declare a winner once a player has at least 11 points and leads by two. [Code](https://github.com/Hazem-AF-Younis/uw-platteville-ee-coursework/tree/main/digital/ee3770-digital-logic)
 
 ### Microcontrollers and embedded systems
-* **Analog-to-digital conversion and low-power modes on the MSP430** (2019). Configured the 12-bit converter in both polling and interrupt modes, displayed results on an LCD, and confirmed the low-power modes on an oscilloscope. [Code](https://github.com/Hazem-AF-Younis/msp430-labs).
-* **GPIO, interrupts, and an LCD menu on the MSP430** (2019). Built a button-driven menu on the MSP430F5529 board with one button polled and one interrupt-driven, to show the difference between the two. [Code](https://github.com/Hazem-AF-Younis/msp430-labs).
 * **String word counter in HCS12 assembly** (2017, team project). A subroutine that counts the characters and words in a string, handles extra spaces anywhere in it, and keeps its local variables in a stack frame. [Code](https://github.com/Hazem-AF-Younis/uw-platteville-ee-coursework/tree/main/digital/ee3780-microprocessors)
 * **Interrupt-driven LED chaser on the HCS12** (2017, team project). Uses the real-time interrupt to light eight LEDs one at a time, about half a second each. [Code](https://github.com/Hazem-AF-Younis/uw-platteville-ee-coursework/tree/main/digital/ee3780-microprocessors)
 * **Metronome on the HCS12** (2017, team project). A five-person final project in HCS12 assembly on a Dragon12-Plus2 board. The user types a tempo from 30 to 220 beats per minute, the program converts the typed characters to a number, and a real-time interrupt sets the tick that flashes the LEDs and sounds the speaker. DIP switches choose between beats per minute and beats per second. [Code](https://github.com/Hazem-AF-Younis/hcs12-metronome).
@@ -113,7 +104,6 @@ The testbench walks a train through every position from both directions, then re
 * **Sensor communication through IoT** (2019). Put the angle sensor on a milled circuit board and sent its readings from an ESP8266 over MQTT to a Node-RED flow on an Amazon Web Services server, which showed them on a web dashboard, lit LEDs by range and emailed the user. [Code](https://github.com/Hazem-AF-Younis/smart-blinds)
 
 ### Circuits and communications
-* **Cascode high-frequency amplifier** (2018). Built a cascoded transistor amplifier on soldered perf board to push the upper −3 dB corner higher, and measured a gain of 26 dB with an oscilloscope and a network analyzer. [Code](https://github.com/Hazem-AF-Younis/uw-platteville-ee-coursework/tree/main/communications/ee4060-electronic-communications)
 * **Class AB power amplifier** (2018). A push-pull output stage with matched power transistors, characterized for clipping, frequency response and total harmonic distortion. [Code](https://github.com/Hazem-AF-Younis/uw-platteville-ee-coursework/tree/main/communications/ee4060-electronic-communications)
 * **Colpitts oscillator** (2018). A 110 kHz sine-wave oscillator delivering 16.5 dBm (11 dBm required) with 0.04% total harmonic distortion. [Code](https://github.com/Hazem-AF-Younis/uw-platteville-ee-coursework/tree/main/communications/ee4060-electronic-communications)
 * **Digital communication system in MATLAB** (2018). Sampled a signal, quantized it to 5 bits, line coded it, sent it with QPSK modulation and recovered it. [Code](https://github.com/Hazem-AF-Younis/uw-platteville-ee-coursework/tree/main/communications/ee4060-electronic-communications)

@@ -13,11 +13,13 @@ I am a PhD candidate in Computer Engineering at The University of Texas at Dalla
 
 I am also an engineering educator. I teach UT Dallas's first-year engineering course and lead labs in digital systems and circuits, and I especially enjoy teaching digital logic, computer architecture, and embedded systems.
 
-Feel free to reach out about speech technology, engineering education, or collaboration.
+My background is in electrical engineering and embedded systems. I have designed digital logic in Verilog and VHDL on FPGA boards, programmed microcontrollers in C and assembly, and built and measured analog circuits. [See my design projects](/projects/).
+
+Feel free to reach out about hardware and embedded systems, speech technology, engineering education, or collaboration.
 
 Teaching
 ======
-For three fall semesters I have been the instructor of record for UT Dallas's required first-year engineering course, ECS 1100, teaching 525 students in sections that ranged from 11 to 297. In Fall 2025, across two lectures of 493 students, the item "Overall, this instructor was excellent" averaged 4.60 out of 5. As a teaching assistant, I led lab sections in Introduction to Digital Systems and Introduction to ECE II. I hold the UT Dallas Graduate Teaching Certificate and the Engineers Who Teach Professional Badge. [More about my teaching](/teaching/).
+For three fall semesters I have been the instructor of record for UT Dallas's required first-year engineering course, ECS 1100, teaching 525 students in sections that ranged from 11 to 297. In Fall 2025, across two lectures of 493 students, the item "Overall, this instructor was excellent" averaged 4.60. As a teaching assistant, I led lab sections in Introduction to Digital Systems and Introduction to ECE II. I hold the UT Dallas Graduate Teaching Certificate and the Engineers Who Teach Professional Badge. [More about my teaching](/teaching/).
 
 Research
 ======

@@ -23,7 +23,7 @@ Testing with listeners beyond the lab
 
 **The question.** Most cochlear implant listening studies require people to travel to a lab, which limits who can take part and how often. Can these experiments run reliably from wherever the participant is?
 
-**The approach.** As part of the NIH-funded CCi-MOBILE project, I built CCi-CLOUD, which runs listening experiments on Amazon Web Services. A participant connects to a remote test session from their own location; the test audio is processed by the CCi-MOBILE research platform and delivered to their implant as electric stimulation. I validated the platform by comparing remote results against conventional sound-booth testing with normal-hearing and cochlear implant listeners.
+**The approach.** As part of the NIH-funded CCi-MOBILE project, I built CCi-CLOUD, which runs listening experiments on Amazon Web Services. A participant connects to a remote test session from their own location; the test audio is processed by the CCi-MOBILE research platform and delivered to their implant as electric stimulation. I compared remote results against conventional sound-booth testing with normal-hearing and cochlear implant listeners.
 
 **Status.** Presented at CIAP 2023; journal manuscript submitted to *Cochlear Implants International*.
 
