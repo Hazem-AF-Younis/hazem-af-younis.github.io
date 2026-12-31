@@ -26,7 +26,10 @@ Making unfamiliar voices easier to understand
 
 Testing with listeners beyond the lab
 ------
-<img src="/images/cci-cloud.png" alt="CCi-CLOUD system diagram, shown with the CCi-MOBILE research platform: a cochlear implant user connects from home to a remote AWS server; test audio plays through a speaker, is processed by the CCi-MOBILE research platform, and is delivered to the cochlear implant as electric stimulation." style="max-width:100%; margin: 0.5em 0 1em;">
+<figure style="margin: 0.5em 0 1em;">
+<img src="/images/cci-cloud-remote-testing.jpg" alt="Remote listener testing with CCi-CLOUD. A virtual desktop on AWS WorkSpaces sends test sounds to participants and saves their responses. Remote settings are untreated rooms with no supervision: home, a campus lounge or an office. Normal-hearing listeners use their own computer with headphones or computer speakers. Cochlear implant listeners use a study laptop and an external loudspeaker about 1.5 meters away, and listen through their speech processor." style="max-width:100%;">
+<figcaption style="font-size:0.8em;">NH: normal hearing. CI: cochlear implant. Figure from the submitted CCi-CLOUD manuscript.</figcaption>
+</figure>
 
 **The question.** Most cochlear implant listening studies require people to travel to a lab, which limits who can take part and how often. Can these experiments run reliably from wherever the participant is?
 
