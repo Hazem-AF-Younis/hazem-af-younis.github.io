@@ -39,7 +39,7 @@ CCi-CLOUD: Remote Listening Tests
 
 <figure class="research-fig" style="max-width:560px;">
 <a href="/images/cci-cloud-remote-testing.jpg"><img src="/images/cci-cloud-remote-testing.jpg" alt="Remote listener testing with CCi-CLOUD. A virtual desktop on AWS WorkSpaces sends test sounds to participants and saves their responses. Remote settings are untreated rooms with no supervision: home, a campus lounge or an office. Normal-hearing listeners use their own computer with headphones or computer speakers. Cochlear implant listeners use a study laptop and an external loudspeaker about 1.5 meters away, and listen through their speech processor."></a>
-<figcaption><strong>Figure 2. How a remote listening test works.</strong> NH: normal hearing. CI: cochlear implant. Figure from the submitted CCi-CLOUD manuscript. Created with Figure Labs (AI-assisted).</figcaption>
+<figcaption><strong>Figure 2. How a remote listening test works.</strong> NH: normal hearing. CI: cochlear implant. Figure from the submitted CCi-CLOUD manuscript.</figcaption>
 </figure>
 
 **What we found.** For normal-hearing listeners, every significant difference between test conditions in the sound booth also appeared in the remote sessions. Overall scores still shifted, mainly lower for speech in background noise, so remote and booth scores are comparable but not interchangeable.
