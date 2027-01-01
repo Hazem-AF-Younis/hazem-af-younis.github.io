@@ -25,7 +25,7 @@ Voice Conversion for Cochlear Implant Users
 <figcaption><strong>Figure 1. From voice conversion to listener testing.</strong> VC: voice conversion. CI: cochlear implant. Figure from H. Younis and J. H. L. Hansen, IEEE SLT 2026.</figcaption>
 </figure>
 
-**What we found.** Familiar voices held up better than unknown ones for cochlear implant users, especially in noise. Voice conversion depended on the voice: it raised word recognition for 5 of the 12, by up to 8 percentage points, and lowered it for the other 7.
+**What we found.** With natural speech, familiar voices were easier for cochlear implant users to understand than unknown ones. Voice conversion depended on the voice: it raised word recognition for 5 of the 12, by up to 8 percentage points, and lowered it for the other 7.
 
 **Why it matters.** The gains trended with each voice's own acoustic traits, such as its pitch range and higher resonances. Common software measures of speech quality (STOI and log-spectral distance) didn't predict them well: of the 6 voices those measures favored, 4 became harder to understand. For hearing technology, converted speech has to be tested with the people who will listen to it.
 
